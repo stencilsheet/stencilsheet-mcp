@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.stencilsheet/stencilsheet",
+  "title": "StencilSheet",
+  "description": "Tattoo stencil multi-page sleeve tiler, thermal printer presets, and local browser converter links.",
+  "websiteUrl": "https://stencilsheet.com",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stencilsheet.com/mcp"
+    }
+  ]
+}
