@@ -1,0 +1,26 @@
+{
+  "name": "stencilsheet",
+  "displayName": "StencilSheet",
+  "version": "1.0.1",
+  "description": "Tattoo stencil multi-page sleeve tiler, thermal printer presets, and preconfigured local browser converter links for Spirit 3-ply paper, Phomemo M08F, Brother PocketJet, and Epson EcoTank.",
+  "author": {
+    "name": "Lalian Limited",
+    "email": "hello@stencilsheet.com",
+    "url": "https://stencilsheet.com"
+  },
+  "homepage": "https://stencilsheet.com",
+  "repository": "https://github.com/stencilsheet/stencilsheet-mcp",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "tattoo",
+    "stencil",
+    "thermal-printer",
+    "phomemo",
+    "brother-pocketjet",
+    "sleeve-tiling"
+  ],
+  "privacyPolicyUrl": "https://stencilsheet.com/privacy",
+  "supportUrl": "https://stencilsheet.com/thermal-tattoo-stencil-printer-guide",
+  "termsOfServiceUrl": "https://stencilsheet.com/terms"
+}
