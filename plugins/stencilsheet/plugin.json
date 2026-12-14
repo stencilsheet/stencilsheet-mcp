@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "stencilsheet",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Thermal-ready tattoo stencil sizing, multi-page sleeve tiling, printer presets, and local browser converter links.",
   "author": {
     "name": "Lalian Limited",
@@ -25,7 +25,11 @@
         "longDescription": "Prepare thermal-ready tattoo stencils for Spirit 3-ply paper, Phomemo M08F, Munbyn ITP05, Brother PocketJet, and Epson EcoTank printers. Calculate multi-page cm or inch sleeve sheet grids, get style-tuned outline and shading contour settings, and open preconfigured local browser converter links.",
         "developerName": "Lalian Limited",
         "category": "Productivity",
-        "capabilities": ["Calculate sheet grids", "Recommend printer settings", "Build converter links"],
+        "capabilities": [
+          "Calculate sheet grids",
+          "Recommend printer settings",
+          "Build converter links"
+        ],
         "websiteURL": "https://stencilsheet.com",
         "supportURL": "https://stencilsheet.com/thermal-tattoo-stencil-printer-guide",
         "privacyPolicyURL": "https://stencilsheet.com/privacy",
