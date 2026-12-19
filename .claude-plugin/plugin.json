@@ -1,7 +1,7 @@
 {
   "name": "stencilsheet",
   "displayName": "StencilSheet",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Tattoo stencil multi-page sleeve tiler, thermal printer presets, and preconfigured local browser converter links for Spirit 3-ply paper, Phomemo M08F, Brother PocketJet, and Epson EcoTank.",
   "author": {
     "name": "Lalian Limited",
