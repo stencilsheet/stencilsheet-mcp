@@ -2,7 +2,7 @@
   "cloudEndpoint": "https://stencilsheet.com/mcp",
   "description": "Work out sheet counts and overlap for large tattoo stencils, get stencil printer settings, and open a ready-set StencilSheet converter link.",
   "homepage": "https://stencilsheet.com",
-  "identifier": "stencilsheet",
+  "identifier": "stencilsheet-stencilsheet-mcp",
   "name": "StencilSheet",
   "prompts": [],
   "resources": [],
