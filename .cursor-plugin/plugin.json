@@ -1,0 +1,33 @@
+{
+  "name": "stencilsheet",
+  "version": "1.1.0",
+  "description": "Work out sheet counts and overlap for large tattoo stencils, get thermal printer settings, and open a ready-set StencilSheet converter link.",
+  "author": {
+    "name": "Lalian Limited",
+    "email": "hello@stencilsheet.com",
+    "url": "https://stencilsheet.com"
+  },
+  "homepage": "https://stencilsheet.com",
+  "repository": "https://github.com/stencilsheet/stencilsheet-mcp",
+  "license": "MIT",
+  "keywords": [
+    "tattoo",
+    "tattoo stencil",
+    "stencil",
+    "sleeve",
+    "thermal printer",
+    "phomemo",
+    "munbyn",
+    "pocketjet",
+    "ecotank",
+    "spirit paper"
+  ],
+  "displayName": "StencilSheet",
+  "logo": "assets/logo.png",
+  "skills": "./skills/",
+  "mcpServers": {
+    "stencilsheet": {
+      "url": "https://stencilsheet.com/mcp"
+    }
+  }
+}

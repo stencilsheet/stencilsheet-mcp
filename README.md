@@ -10,10 +10,27 @@ The StencilSheet connector exposes three read-only, stateless tools:
 - `recommend_thermal_settings`: Returns tuned line sensitivity, outline weight, despeckle cleanup, contrast, shading contour count, and Spirit 3-ply paper feed tips for Phomemo M08F, Munbyn ITP05, Brother PocketJet, Epson EcoTank, and Spirit thermal copiers.
 - `build_stencil_workbench_link`: Generates a preconfigured StencilSheet converter session with printer preset, paper size, physical dimensions, horizontal skin-transfer mirror flip, preview palette, and sliders already set.
 
+## Install
+
+The server address is `https://stencilsheet.com/mcp` (Streamable HTTP). It needs no account and no key.
+
+- **Gemini CLI:** `gemini extensions install https://github.com/stencilsheet/stencilsheet-mcp`
+- **Kiro:** in the Powers panel choose Add Custom Power, then Import power from GitHub, and paste this repository's address.
+- **Cursor and Grok Build:** this repository is a plugin. You can also add the server address on its own as a remote MCP server.
+- **Skill only:** `npx skills add stencilsheet/stencilsheet-mcp`
+- **Cline:** see [llms-install.md](llms-install.md).
+- **Any other client:** add the server address as a remote MCP server.
+
 ## Data handling and privacy
 
 - All three tools are stateless and read-only. They receive only the sizing, printer, and style parameters for the current request and store no conversation data, accounts, or images.
-- Reference photos are never sent to the connector. Local stencil conversion runs inside the artist's browser on iPad or desktop.
+- Every tool call goes to `stencilsheet.com`. This repository holds configuration and instructions only, with no code that runs on your computer.
+- Reference photos are never sent to the connector. Instant Local converts photos inside the artist's browser. The optional AI Stencil on the website sends the chosen photo through StencilSheet to Google Gemini.
+- Privacy policy: https://stencilsheet.com/privacy
+
+## Prices
+
+The connector is free. The website has a free plan, and paid plans start at $14.99 a month: https://stencilsheet.com/pricing
 
 ## Example prompts
 

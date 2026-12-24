@@ -1,0 +1,11 @@
+{
+  "name": "stencilsheet",
+  "version": "1.1.0",
+  "description": "Work out sheet counts and overlap for large tattoo stencils, get thermal printer settings, and open a ready-set StencilSheet converter link.",
+  "mcpServers": {
+    "stencilsheet": {
+      "type": "http",
+      "url": "https://stencilsheet.com/mcp"
+    }
+  }
+}
