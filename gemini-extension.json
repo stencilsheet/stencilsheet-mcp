@@ -1,7 +1,7 @@
 {
   "name": "stencilsheet",
-  "version": "1.1.0",
-  "description": "Work out sheet counts and overlap for large tattoo stencils, get thermal printer settings, and open a ready-set StencilSheet converter link.",
+  "version": "1.2.0",
+  "description": "Tattoo stencil maker for tattoo artists. Get a ready-set link to turn a photo into a stencil at actual size, split a tattoo sleeve across sheets, and find the right thermal printer settings.",
   "mcpServers": {
     "stencilsheet": {
       "type": "http",

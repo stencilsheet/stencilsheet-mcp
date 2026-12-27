@@ -24,6 +24,7 @@ The server address is `https://stencilsheet.com/mcp` (Streamable HTTP). It needs
 ## Data handling and privacy
 
 - All three tools are stateless and read-only. They receive only the sizing, printer, and style parameters for the current request and store no conversation data, accounts, or images.
+- We count tool calls by app, tool, country and result, so we know how many people the connector helps. The counts hold no address and nothing that was asked.
 - Every tool call goes to `stencilsheet.com`. This repository holds configuration and instructions only, with no code that runs on your computer.
 - Reference photos are never sent to the connector. Instant Local converts photos inside the artist's browser. The optional AI Stencil on the website sends the chosen photo through StencilSheet to Google Gemini.
 - Privacy policy: https://stencilsheet.com/privacy
@@ -34,6 +35,7 @@ The connector is free. The website has a free plan, and paid plans start at $14.
 
 ## Example prompts
 
+- Help me turn a photo into a tattoo stencil.
 - Split a 34 x 36 cm half sleeve across Spirit 8.5x11 sheets with 12 mm overlap.
 - Recommend Phomemo M08F thermal stencil presets for a black-and-grey realism rose.
 - Build a mirrored Brother PocketJet converter session for a 16 x 28 cm forearm piece.
