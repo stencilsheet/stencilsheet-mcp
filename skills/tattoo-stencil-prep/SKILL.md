@@ -1,6 +1,6 @@
 ---
 name: tattoo-stencil-prep
-description: Use for any request about making, sizing or printing a tattoo stencil. Covers photo to stencil and image to stencil, photo to tattoo stencil, turning a tattoo design or drawing into line art, tattoo size and true size printing, large stencils split across pages, mirror image for stencil transfer paper and spirit paper, and tattoo printer or stencil printer settings for Phomemo, Munbyn, Brother PocketJet and Epson EcoTank.
+description: Use for any request about making, sizing or printing a tattoo stencil. Covers the photo to stencil converter, image to stencil, photo to tattoo stencil, turning a tattoo design or drawing into line art, tattoo size and true size printing, large stencils split across pages, mirror image for stencil transfer paper and spirit paper, and tattoo printer or stencil printer settings for Phomemo, Munbyn, Brother PocketJet and Epson EcoTank.
 ---
 
 # Tattoo stencil prep with StencilSheet
