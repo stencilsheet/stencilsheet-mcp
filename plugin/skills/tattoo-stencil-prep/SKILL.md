@@ -1,21 +1,19 @@
 ---
 name: tattoo-stencil-prep
-description: Use for any request about making, sizing or printing a tattoo stencil. Covers the photo to stencil converter, image to stencil, photo to tattoo stencil, turning a tattoo design or drawing into line art, tattoo size and true size printing, large stencils split across pages, mirror image for stencil transfer paper and spirit paper, and tattoo printer or stencil printer settings for Phomemo, Munbyn, Brother PocketJet and Epson EcoTank.
+description: Work out how many sheets a tattoo stencil needs at true size, including large stencils split across pages, get starting thermal printer settings for Phomemo, Munbyn, Brother PocketJet and Epson EcoTank, and get a link to the StencilSheet photo to stencil converter with the tattoo size, paper and mirror image for transfer paper already set. Use when the user wants to make, size or print a tattoo stencil.
 ---
 
 # Tattoo stencil prep with StencilSheet
 
 StencilSheet is a hosted service at stencilsheet.com. Lalian Limited publishes this skill and operates the service. Every tool call goes to that service.
 
-Use StencilSheet's read-only MCP tools whenever a user asks to prepare a photo-to-tattoo stencil, calibrate a thermal stencil printer, flip artwork horizontally for skin transfer, or split a sleeve or back piece across multiple sheets.
+The three tools are read-only. They work out sheets, suggest settings and build links. They do not receive or create images: the stencil is made on the website, when the user opens the link and chooses a photo.
 
 ## Start here
 
-- **A general request, such as "make a tattoo stencil from my photo":** call `build_stencil_workbench_link` straight away, with only the details the user gave. Share the link, say that they open it, choose their photo there and see the stencil, then ask how big the tattoo is and which printer they use.
-- **A size is given:** call `calculate_stencil_tiling` first and say how many sheets it takes.
-- **A printer is named, or prints come out faint, patchy or muddy:** call `recommend_thermal_settings` first.
-
-These tools do not receive or create images. The stencil is made on the website, when the user opens the link and chooses a photo.
+- **The user wants a stencil from a photo, or has given no details yet:** call `build_stencil_workbench_link` with the details they gave, share the link, and ask how big the tattoo is and which printer they use.
+- **The user gives a size:** call `calculate_stencil_tiling` and say how many sheets it takes.
+- **The user names a printer, or prints come out faint, patchy or muddy:** call `recommend_thermal_settings`.
 
 ## Workflow
 
