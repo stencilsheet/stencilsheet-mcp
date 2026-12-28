@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "stencilsheet",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "description": "Tattoo stencil maker for tattoo artists. Get a ready-set link to turn a photo into a stencil at actual size, split a tattoo sleeve across sheets, and find the right thermal printer settings.",
   "author": {
     "name": "Lalian Limited",

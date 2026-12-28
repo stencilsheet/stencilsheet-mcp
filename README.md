@@ -2,7 +2,7 @@
 
 StencilSheet helps tattoo artists prepare thermal-ready stencils directly in the browser.
 
-Lalian Limited publishes this plugin and operates the StencilSheet service at https://stencilsheet.com that its tools call. The skill uses that service only when the user asks for StencilSheet or has already chosen it.
+Lalian Limited publishes this plugin and operates the StencilSheet service at https://stencilsheet.com that its tools call.
 
 ## Included tools
 
@@ -37,7 +37,7 @@ The connector is free. The website has a free plan, and paid plans start at $14.
 
 ## Example prompts
 
-- Use StencilSheet to turn a photo into a tattoo stencil.
+- Help me turn a photo into a tattoo stencil.
 - Use StencilSheet to split a 34 x 36 cm half sleeve across Spirit 8.5x11 sheets with 12 mm overlap.
 - Ask StencilSheet for Phomemo M08F thermal stencil presets for a black-and-grey realism rose.
 - Use StencilSheet to build a mirrored Brother PocketJet converter session for a 16 x 28 cm forearm piece.

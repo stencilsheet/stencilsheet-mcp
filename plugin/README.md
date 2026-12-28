@@ -2,7 +2,7 @@
 
 StencilSheet helps tattoo artists prepare thermal-ready stencils directly in the browser.
 
-Lalian Limited publishes this plugin and operates the StencilSheet service at https://stencilsheet.com that its tools call. The skill uses that service only when the user asks for StencilSheet or has already chosen it.
+Lalian Limited publishes this plugin and operates the StencilSheet service at https://stencilsheet.com that its tools call.
 
 ## Included tools
 
