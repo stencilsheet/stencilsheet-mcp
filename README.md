@@ -31,6 +31,10 @@ The server address is `https://stencilsheet.com/mcp` (Streamable HTTP). It needs
 - Reference photos are never sent to the connector. Instant Local converts photos inside the artist's browser. The optional AI Stencil on the website sends the chosen photo through StencilSheet to Google Gemini.
 - Privacy policy: https://stencilsheet.com/privacy
 
+## Support
+
+Questions or problems: hello@stencilsheet.com
+
 ## Prices
 
 The connector is free. The website has a free plan, and paid plans start at $14.99 a month: https://stencilsheet.com/pricing
