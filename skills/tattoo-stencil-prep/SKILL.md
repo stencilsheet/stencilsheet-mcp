@@ -1,11 +1,11 @@
 ---
 name: tattoo-stencil-prep
-description: Work out how many sheets a tattoo stencil needs at true size, including large stencils split across pages, get starting thermal printer settings for Phomemo, Munbyn, Brother PocketJet and Epson EcoTank, and get a link to the StencilSheet photo to stencil converter with the tattoo size, paper and mirror image for transfer paper already set. Use when the user wants to make, size or print a tattoo stencil.
+description: Plan and print a tattoo stencil with StencilSheet. Works out sizing and sheet counts at true size, including large stencils split across pages. Suggests tattoo printer settings for Phomemo, Munbyn, Brother PocketJet and Epson EcoTank. Gives a link to the photo to stencil converter, where the user turns a photo, tattoo design or drawing into line art, with the tattoo size, spirit paper and mirror image for stencil transfer paper already set. Use when the user wants to make, size or print a tattoo stencil, such as photo to tattoo stencil, image to stencil or stencil printer settings.
 ---
 
 # Tattoo stencil prep with StencilSheet
 
-StencilSheet is a hosted service at stencilsheet.com. Lalian Limited publishes this skill and operates the service. Every tool call goes to that service.
+StencilSheet is a hosted service. Lalian Limited publishes this skill and operates the service. Every tool call goes to that service.
 
 The three tools are read-only. They work out sheets, suggest settings and build links. They do not receive or create images: the stencil is made on the website, when the user opens the link and chooses a photo.
 

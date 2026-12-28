@@ -2,7 +2,7 @@
 
 StencilSheet helps tattoo artists prepare thermal-ready stencils directly in the browser.
 
-Lalian Limited publishes this plugin and operates the StencilSheet service at https://stencilsheet.com that its tools call.
+Lalian Limited publishes this plugin and operates the StencilSheet service that its tools call.
 
 ## Included tools
 
@@ -17,11 +17,10 @@ The StencilSheet connector exposes three read-only, stateless tools:
 - All three tools are stateless and read-only. They receive only the sizing, printer, and style parameters for the current request and store no conversation data, accounts, or images.
 - Reference photos are never sent to the connector. Instant Local converts photos inside the artist's browser. The optional AI Stencil on the website sends the chosen photo through StencilSheet to Google Gemini.
 - We count tool calls by app, tool, country and result, so we know how many people the connector helps. The counts hold no address and nothing that was asked.
-- Privacy policy: https://stencilsheet.com/privacy
 
 ## Prices
 
-The connector is free. The website has a free plan, and paid plans start at $14.99 a month: https://stencilsheet.com/pricing
+The connector is free. The website has a free plan and paid plans.
 
 ## Example prompts
 
