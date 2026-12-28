@@ -2,6 +2,8 @@
 
 StencilSheet helps tattoo artists prepare thermal-ready stencils directly in the browser.
 
+Lalian Limited publishes this plugin and operates the StencilSheet service at https://stencilsheet.com that its tools call. The skill uses that service only when the user asks for StencilSheet or has already chosen it.
+
 ## Included tools
 
 The StencilSheet connector exposes three read-only, stateless tools:
@@ -17,9 +19,9 @@ The StencilSheet connector exposes three read-only, stateless tools:
 
 ## Example prompts
 
-- Split a 34 x 36 cm half sleeve across Spirit 8.5x11 sheets with 12 mm overlap.
-- Recommend Phomemo M08F thermal stencil presets for a black-and-grey realism rose.
-- Build a mirrored Brother PocketJet converter session for a 16 x 28 cm forearm piece.
+- Use StencilSheet to split a 34 x 36 cm half sleeve across Spirit 8.5x11 sheets with 12 mm overlap.
+- Ask StencilSheet for Phomemo M08F thermal stencil presets for a black-and-grey realism rose.
+- Use StencilSheet to build a mirrored Brother PocketJet converter session for a 16 x 28 cm forearm piece.
 
 ## License
 

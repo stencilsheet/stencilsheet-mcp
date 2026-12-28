@@ -1,6 +1,6 @@
 # StencilSheet
 
-This power helps tattoo artists plan stencils at true size.
+This power helps tattoo artists plan stencils at true size. Lalian Limited publishes it and operates the StencilSheet service at https://stencilsheet.com that its tools call.
 
 ## What it covers
 
@@ -10,6 +10,6 @@ This power helps tattoo artists plan stencils at true size.
 
 ## Where to start
 
-Give the finished size and the paper, for example "Split a 34 x 36 cm half sleeve across Letter sheets with 12 mm overlap". The `tattoo-stencil-prep` skill has the steps.
+Ask for StencilSheet, and give the finished size and the paper, for example "Use StencilSheet to split a 34 x 36 cm half sleeve across Letter sheets with 12 mm overlap". The `tattoo-stencil-prep` skill has the steps.
 
 The tools need no account and never receive photos.
